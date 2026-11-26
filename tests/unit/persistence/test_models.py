@@ -365,6 +365,7 @@ def test_base_includes_all_models():
         "build_unit_files",
         "http_routes",
         "http_routes_stamp",
+        "package_advisories",
         "pipeline_jobs",
         "graph_metrics",
         "graph_node_membership",
